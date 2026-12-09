@@ -1,0 +1,112 @@
+{
+  "inheritance" : {
+    "depths" : {
+      "AKt" : 0,
+      "P1" : 1,
+      "P2" : 1,
+      "P3" : 1,
+      "P4" : 1,
+      "Point" : 1,
+      "X" : 0,
+      "YImpl" : 0
+    },
+    "maxDepth" : 1,
+    "averageDepth" : 0.625
+  },
+  "fields" : {
+    "fieldCounts" : {
+      "AKt" : 0,
+      "P1" : 1,
+      "P2" : 1,
+      "P3" : 1,
+      "P4" : 1,
+      "Point" : 1,
+      "X" : 1,
+      "YImpl" : 1
+    },
+    "averageFieldCount" : 0.875
+  },
+  "abc" : {
+    "classMetrics" : {
+      "AKt" : {
+        "a" : 6,
+        "b" : 20,
+        "c" : 7,
+        "value" : 22.022715545545243
+      },
+      "Abstract" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "P1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "P2" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "P3" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "P4" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "Point" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "X" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "Y" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "YImpl" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      }
+    },
+    "projectMetrics" : {
+      "a" : 6,
+      "b" : 35,
+      "c" : 7,
+      "value" : 36.193922141707716
+    }
+  },
+  "methodOverrides" : {
+    "overriddenMethodCounts" : {
+      "AKt" : 0,
+      "P1" : 1,
+      "P2" : 1,
+      "P3" : 1,
+      "P4" : 1,
+      "Point" : 1,
+      "X" : 0,
+      "YImpl" : 1
+    },
+    "averageOverriddenMethodCount" : 0.75
+  }
+}

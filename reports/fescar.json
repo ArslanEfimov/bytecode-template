@@ -1,0 +1,2833 @@
+{
+  "inheritance" : {
+    "depths" : {
+      "ServerTest" : 0,
+      "WriteStoreTest" : 0,
+      "WriteStoreTest$1" : 0,
+      "com/alibaba/fescar/common/Constants" : 0,
+      "com/alibaba/fescar/common/XID" : 0,
+      "com/alibaba/fescar/common/exception/FrameworkErrorCode" : 0,
+      "com/alibaba/fescar/common/exception/FrameworkException" : 0,
+      "com/alibaba/fescar/common/exception/NotSupportYetException" : 0,
+      "com/alibaba/fescar/common/exception/ShouldNeverHappenException" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader$1" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException" : 0,
+      "com/alibaba/fescar/common/thread/NamedThreadFactory" : 0,
+      "com/alibaba/fescar/common/util/BlobUtils" : 0,
+      "com/alibaba/fescar/common/util/NetUtil" : 0,
+      "com/alibaba/fescar/common/util/StringUtils" : 0,
+      "com/alibaba/fescar/config/ConfigFuture" : 0,
+      "com/alibaba/fescar/config/ConfigFuture$ConfigOperation" : 0,
+      "com/alibaba/fescar/config/ConfigurationFactory" : 0,
+      "com/alibaba/fescar/config/FileConfiguration" : 0,
+      "com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable" : 0,
+      "com/alibaba/fescar/config/FileConfigurationTest" : 0,
+      "com/alibaba/fescar/core/context/ContextCoreLoader" : 0,
+      "com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder" : 0,
+      "com/alibaba/fescar/core/context/RootContext" : 0,
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore" : 0,
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore$1" : 0,
+      "com/alibaba/fescar/core/exception/AbstractExceptionHander" : 0,
+      "com/alibaba/fescar/core/exception/TransactionException" : 0,
+      "com/alibaba/fescar/core/exception/TransactionExceptionCode" : 0,
+      "com/alibaba/fescar/core/message/CodecTest" : 0,
+      "com/alibaba/fescar/core/model/BranchStatus" : 0,
+      "com/alibaba/fescar/core/model/BranchType" : 0,
+      "com/alibaba/fescar/core/model/GlobalStatus" : 0,
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyRequest" : 1,
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyResponse" : 2,
+      "com/alibaba/fescar/core/protocol/AbstractMessage" : 0,
+      "com/alibaba/fescar/core/protocol/AbstractResultMessage" : 1,
+      "com/alibaba/fescar/core/protocol/HeartbeatMessage" : 0,
+      "com/alibaba/fescar/core/protocol/MergeResultMessage" : 1,
+      "com/alibaba/fescar/core/protocol/MergedWarpMessage" : 1,
+      "com/alibaba/fescar/core/protocol/MessageFuture" : 0,
+      "com/alibaba/fescar/core/protocol/RegisterRMRequest" : 2,
+      "com/alibaba/fescar/core/protocol/RegisterRMResponse" : 3,
+      "com/alibaba/fescar/core/protocol/RegisterTMRequest" : 2,
+      "com/alibaba/fescar/core/protocol/RegisterTMResponse" : 3,
+      "com/alibaba/fescar/core/protocol/ResultCode" : 0,
+      "com/alibaba/fescar/core/protocol/RpcMessage" : 0,
+      "com/alibaba/fescar/core/protocol/UncompatibleVersionException" : 0,
+      "com/alibaba/fescar/core/protocol/Version" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportRequest" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse" : 4,
+      "com/alibaba/fescar/core/rpc/ChannelManager" : 0,
+      "com/alibaba/fescar/core/rpc/ClientType" : 0,
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl" : 0,
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable" : 0,
+      "com/alibaba/fescar/core/rpc/RpcContext" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/MessageCodecHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyClientConfig" : 1,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyServerConfig" : 1,
+      "com/alibaba/fescar/core/rpc/netty/RmMessageListener" : 0,
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient" : 2,
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/RpcClientHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/RpcServer" : 2,
+      "com/alibaba/fescar/core/rpc/netty/RpcServerHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient" : 2,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClientTest" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TransportProtocolType" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TransportServerType" : 0,
+      "com/alibaba/fescar/core/service/ConfigurationKeys" : 0,
+      "com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl" : 0,
+      "com/alibaba/fescar/dubbo/TransactionPropagationFilter" : 0,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT" : 1,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$1" : 0,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$2" : 0,
+      "com/alibaba/fescar/rm/RMClientAT" : 0,
+      "com/alibaba/fescar/rm/RMHandlerAT" : 2,
+      "com/alibaba/fescar/rm/datasource/AbstractConnectionProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy" : 2,
+      "com/alibaba/fescar/rm/datasource/AbstractStatementProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker" : 0,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$1" : 0,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context" : 0,
+      "com/alibaba/fescar/rm/datasource/ConnectionContext" : 0,
+      "com/alibaba/fescar/rm/datasource/ConnectionProxy" : 1,
+      "com/alibaba/fescar/rm/datasource/DataSourceManager" : 0,
+      "com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder" : 0,
+      "com/alibaba/fescar/rm/datasource/DataSourceProxy" : 1,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy" : 3,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1" : 0,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2" : 0,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3" : 0,
+      "com/alibaba/fescar/rm/datasource/StatementProxy" : 1,
+      "com/alibaba/fescar/rm/datasource/StatementProxy$1" : 0,
+      "com/alibaba/fescar/rm/datasource/StatementProxy$2" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/DeleteExecutor" : 2,
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/InsertExecutor" : 2,
+      "com/alibaba/fescar/rm/datasource/exec/LockConflictException" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/LockRetryController" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/PlainExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/UpdateExecutor" : 2,
+      "com/alibaba/fescar/rm/datasource/sql/SQLParsingException" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/SQLType" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Field" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexType" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/KeyType" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Null" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Row" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLog" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/SQLUndoLog" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogManager" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$1" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$2" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$3" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$4" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$5" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$6" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$7" : 0,
+      "com/alibaba/fescar/server/Server" : 0,
+      "com/alibaba/fescar/server/UUIDGenerator" : 0,
+      "com/alibaba/fescar/server/coordinator/CoreFactory" : 0,
+      "com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator" : 2,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$1" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$2" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$3" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$4" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCore" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCore$1" : 0,
+      "com/alibaba/fescar/server/lock/DefaultLockManagerImpl" : 0,
+      "com/alibaba/fescar/server/lock/LockManagerFactory" : 0,
+      "com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder" : 0,
+      "com/alibaba/fescar/server/session/AbstractSessionManager" : 0,
+      "com/alibaba/fescar/server/session/BranchSession" : 0,
+      "com/alibaba/fescar/server/session/DefaultSessionManager" : 1,
+      "com/alibaba/fescar/server/session/DefaultSessionManager$1" : 0,
+      "com/alibaba/fescar/server/session/FileBasedSessionManager" : 1,
+      "com/alibaba/fescar/server/session/GlobalSession" : 0,
+      "com/alibaba/fescar/server/session/SessionCondition" : 0,
+      "com/alibaba/fescar/server/session/SessionHolder" : 0,
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager" : 0,
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable" : 0,
+      "com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation" : 0,
+      "com/alibaba/fescar/server/store/TransactionWriteFuture" : 0,
+      "com/alibaba/fescar/server/store/TransactionWriteStore" : 0,
+      "com/alibaba/fescar/server/store/TransactionWriteStore$1" : 0,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionScanner" : 0,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor" : 0,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1" : 0,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2" : 0,
+      "com/alibaba/fescar/spring/annotation/MethodDesc" : 0,
+      "com/alibaba/fescar/test/DataSourceBasicTest" : 0,
+      "com/alibaba/fescar/test/DataSourceBasicTest$1" : 1,
+      "com/alibaba/fescar/test/client/AppTest" : 0,
+      "com/alibaba/fescar/test/client/AppTest$1" : 0,
+      "com/alibaba/fescar/test/client/AppTest$MyBusinessException" : 0,
+      "com/alibaba/fescar/test/common/ApplicationKeeper" : 0,
+      "com/alibaba/fescar/test/common/ApplicationKeeper$1" : 0,
+      "com/alibaba/fescar/tm/DefaultTransactionManager" : 0,
+      "com/alibaba/fescar/tm/DefaultTransactionManager$1" : 0,
+      "com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder" : 0,
+      "com/alibaba/fescar/tm/TMClient" : 0,
+      "com/alibaba/fescar/tm/api/APITest" : 0,
+      "com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl" : 0,
+      "com/alibaba/fescar/tm/api/DefaultGlobalTransaction" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$1" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$2" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2" : 0,
+      "com/alibaba/fescar/tm/api/GlobalTransactionContext" : 0,
+      "com/alibaba/fescar/tm/api/GlobalTransactionRole" : 0,
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$Code" : 0,
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException" : 0,
+      "com/alibaba/fescar/tm/api/TransactionalTemplate" : 0,
+      "com/alibaba/fescar/tm/dubbo/Order" : 0,
+      "com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl" : 0,
+      "com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl" : 0,
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl" : 0,
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1" : 0,
+      "com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl" : 0
+    },
+    "maxDepth" : 4,
+    "averageDepth" : 0.5272727272727272
+  },
+  "fields" : {
+    "fieldCounts" : {
+      "ServerTest" : 1,
+      "WriteStoreTest" : 5,
+      "WriteStoreTest$1" : 0,
+      "com/alibaba/fescar/common/Constants" : 4,
+      "com/alibaba/fescar/common/XID" : 2,
+      "com/alibaba/fescar/common/exception/FrameworkErrorCode" : 21,
+      "com/alibaba/fescar/common/exception/FrameworkException" : 3,
+      "com/alibaba/fescar/common/exception/NotSupportYetException" : 0,
+      "com/alibaba/fescar/common/exception/ShouldNeverHappenException" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader" : 4,
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader$1" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException" : 1,
+      "com/alibaba/fescar/common/thread/NamedThreadFactory" : 4,
+      "com/alibaba/fescar/common/util/BlobUtils" : 0,
+      "com/alibaba/fescar/common/util/NetUtil" : 5,
+      "com/alibaba/fescar/common/util/StringUtils" : 0,
+      "com/alibaba/fescar/config/ConfigFuture" : 9,
+      "com/alibaba/fescar/config/ConfigFuture$ConfigOperation" : 5,
+      "com/alibaba/fescar/config/ConfigurationFactory" : 1,
+      "com/alibaba/fescar/config/FileConfiguration" : 6,
+      "com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable" : 2,
+      "com/alibaba/fescar/config/FileConfigurationTest" : 1,
+      "com/alibaba/fescar/core/context/ContextCoreLoader" : 0,
+      "com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder" : 1,
+      "com/alibaba/fescar/core/context/RootContext" : 3,
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore" : 1,
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore$1" : 1,
+      "com/alibaba/fescar/core/exception/AbstractExceptionHander" : 0,
+      "com/alibaba/fescar/core/exception/TransactionException" : 1,
+      "com/alibaba/fescar/core/exception/TransactionExceptionCode" : 16,
+      "com/alibaba/fescar/core/message/CodecTest" : 0,
+      "com/alibaba/fescar/core/model/BranchStatus" : 12,
+      "com/alibaba/fescar/core/model/BranchType" : 3,
+      "com/alibaba/fescar/core/model/GlobalStatus" : 16,
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyRequest" : 6,
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyResponse" : 3,
+      "com/alibaba/fescar/core/protocol/AbstractMessage" : 27,
+      "com/alibaba/fescar/core/protocol/AbstractResultMessage" : 4,
+      "com/alibaba/fescar/core/protocol/HeartbeatMessage" : 4,
+      "com/alibaba/fescar/core/protocol/MergeResultMessage" : 3,
+      "com/alibaba/fescar/core/protocol/MergedWarpMessage" : 4,
+      "com/alibaba/fescar/core/protocol/MessageFuture" : 6,
+      "com/alibaba/fescar/core/protocol/RegisterRMRequest" : 2,
+      "com/alibaba/fescar/core/protocol/RegisterRMResponse" : 1,
+      "com/alibaba/fescar/core/protocol/RegisterTMRequest" : 1,
+      "com/alibaba/fescar/core/protocol/RegisterTMResponse" : 1,
+      "com/alibaba/fescar/core/protocol/ResultCode" : 3,
+      "com/alibaba/fescar/core/protocol/RpcMessage" : 6,
+      "com/alibaba/fescar/core/protocol/UncompatibleVersionException" : 0,
+      "com/alibaba/fescar/core/protocol/Version" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest" : 6,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest" : 5,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportRequest" : 5,
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportResponse" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse" : 0,
+      "com/alibaba/fescar/core/rpc/ChannelManager" : 5,
+      "com/alibaba/fescar/core/rpc/ClientType" : 3,
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl" : 9,
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable" : 1,
+      "com/alibaba/fescar/core/rpc/RpcContext" : 10,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting" : 15,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2" : 2,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3" : 3,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4" : 3,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient" : 15,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer" : 7,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler" : 1,
+      "com/alibaba/fescar/core/rpc/netty/MessageCodecHandler" : 9,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig" : 13,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode" : 6,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyClientConfig" : 28,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey" : 3,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole" : 5,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory" : 2,
+      "com/alibaba/fescar/core/rpc/netty/NettyServerConfig" : 19,
+      "com/alibaba/fescar/core/rpc/netty/RmMessageListener" : 2,
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient" : 16,
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/RpcClientHandler" : 2,
+      "com/alibaba/fescar/core/rpc/netty/RpcServer" : 4,
+      "com/alibaba/fescar/core/rpc/netty/RpcServerHandler" : 2,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient" : 16,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClientTest" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TransportProtocolType" : 5,
+      "com/alibaba/fescar/core/rpc/netty/TransportServerType" : 4,
+      "com/alibaba/fescar/core/service/ConfigurationKeys" : 9,
+      "com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl" : 2,
+      "com/alibaba/fescar/dubbo/TransactionPropagationFilter" : 1,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT" : 0,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$1" : 1,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$2" : 1,
+      "com/alibaba/fescar/rm/RMClientAT" : 0,
+      "com/alibaba/fescar/rm/RMHandlerAT" : 2,
+      "com/alibaba/fescar/rm/datasource/AbstractConnectionProxy" : 3,
+      "com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy" : 1,
+      "com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy" : 1,
+      "com/alibaba/fescar/rm/datasource/AbstractStatementProxy" : 3,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker" : 4,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$1" : 1,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context" : 4,
+      "com/alibaba/fescar/rm/datasource/ConnectionContext" : 4,
+      "com/alibaba/fescar/rm/datasource/ConnectionProxy" : 2,
+      "com/alibaba/fescar/rm/datasource/DataSourceManager" : 2,
+      "com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder" : 1,
+      "com/alibaba/fescar/rm/datasource/DataSourceProxy" : 2,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1" : 1,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2" : 1,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3" : 1,
+      "com/alibaba/fescar/rm/datasource/StatementProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/StatementProxy$1" : 1,
+      "com/alibaba/fescar/rm/datasource/StatementProxy$2" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor" : 4,
+      "com/alibaba/fescar/rm/datasource/exec/DeleteExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/InsertExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/LockConflictException" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/LockRetryController" : 4,
+      "com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/PlainExecutor" : 3,
+      "com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/UpdateExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/SQLParsingException" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/SQLType" : 49,
+      "com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2" : 3,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1" : 3,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1" : 3,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta" : 18,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Field" : 4,
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta" : 9,
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexType" : 6,
+      "com/alibaba/fescar/rm/datasource/sql/struct/KeyType" : 3,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Null" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Row" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta" : 3,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache" : 3,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1" : 2,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords" : 3,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1" : 2,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLog" : 3,
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/SQLUndoLog" : 4,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogManager" : 5,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder" : 1,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler" : 0,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$1" : 2,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$2" : 2,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$3" : 2,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$4" : 2,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$5" : 2,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$6" : 2,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$7" : 2,
+      "com/alibaba/fescar/server/Server" : 1,
+      "com/alibaba/fescar/server/UUIDGenerator" : 2,
+      "com/alibaba/fescar/server/coordinator/CoreFactory" : 0,
+      "com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder" : 1,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator" : 7,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$1" : 1,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$2" : 1,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$3" : 1,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$4" : 1,
+      "com/alibaba/fescar/server/coordinator/DefaultCore" : 3,
+      "com/alibaba/fescar/server/coordinator/DefaultCore$1" : 1,
+      "com/alibaba/fescar/server/lock/DefaultLockManagerImpl" : 3,
+      "com/alibaba/fescar/server/lock/LockManagerFactory" : 0,
+      "com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder" : 1,
+      "com/alibaba/fescar/server/session/AbstractSessionManager" : 4,
+      "com/alibaba/fescar/server/session/BranchSession" : 12,
+      "com/alibaba/fescar/server/session/DefaultSessionManager" : 0,
+      "com/alibaba/fescar/server/session/DefaultSessionManager$1" : 1,
+      "com/alibaba/fescar/server/session/FileBasedSessionManager" : 0,
+      "com/alibaba/fescar/server/session/GlobalSession" : 10,
+      "com/alibaba/fescar/server/session/SessionCondition" : 2,
+      "com/alibaba/fescar/server/session/SessionHolder" : 8,
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager" : 28,
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable" : 1,
+      "com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation" : 8,
+      "com/alibaba/fescar/server/store/TransactionWriteFuture" : 9,
+      "com/alibaba/fescar/server/store/TransactionWriteStore" : 2,
+      "com/alibaba/fescar/server/store/TransactionWriteStore$1" : 1,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionScanner" : 12,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor" : 3,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1" : 3,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2" : 1,
+      "com/alibaba/fescar/spring/annotation/MethodDesc" : 2,
+      "com/alibaba/fescar/test/DataSourceBasicTest" : 0,
+      "com/alibaba/fescar/test/DataSourceBasicTest$1" : 0,
+      "com/alibaba/fescar/test/client/AppTest" : 3,
+      "com/alibaba/fescar/test/client/AppTest$1" : 1,
+      "com/alibaba/fescar/test/client/AppTest$MyBusinessException" : 1,
+      "com/alibaba/fescar/test/common/ApplicationKeeper" : 3,
+      "com/alibaba/fescar/test/common/ApplicationKeeper$1" : 2,
+      "com/alibaba/fescar/tm/DefaultTransactionManager" : 0,
+      "com/alibaba/fescar/tm/DefaultTransactionManager$1" : 0,
+      "com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder" : 1,
+      "com/alibaba/fescar/tm/TMClient" : 0,
+      "com/alibaba/fescar/tm/api/APITest" : 0,
+      "com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl" : 1,
+      "com/alibaba/fescar/tm/api/DefaultGlobalTransaction" : 7,
+      "com/alibaba/fescar/tm/api/DemoCode" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$1" : 1,
+      "com/alibaba/fescar/tm/api/DemoCode$2" : 1,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler" : 1,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1" : 3,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2" : 3,
+      "com/alibaba/fescar/tm/api/GlobalTransactionContext" : 1,
+      "com/alibaba/fescar/tm/api/GlobalTransactionRole" : 3,
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$Code" : 5,
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException" : 3,
+      "com/alibaba/fescar/tm/api/TransactionalTemplate" : 0,
+      "com/alibaba/fescar/tm/dubbo/Order" : 5,
+      "com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl" : 2,
+      "com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl" : 3,
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl" : 3,
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1" : 2,
+      "com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl" : 2
+    },
+    "averageFieldCount" : 3.1272727272727274
+  },
+  "abc" : {
+    "classMetrics" : {
+      "ServerTest" : {
+        "a" : 1,
+        "b" : 10,
+        "c" : 0,
+        "value" : 10.04987562112089
+      },
+      "WriteStoreTest" : {
+        "a" : 19,
+        "b" : 99,
+        "c" : 9,
+        "value" : 101.2077072163973
+      },
+      "WriteStoreTest$1" : {
+        "a" : 8,
+        "b" : 17,
+        "c" : 1,
+        "value" : 18.81488772222678
+      },
+      "com/alibaba/fescar/common/Constants" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/common/XID" : {
+        "a" : 2,
+        "b" : 13,
+        "c" : 2,
+        "value" : 13.30413469565007
+      },
+      "com/alibaba/fescar/common/exception/FrameworkErrorCode" : {
+        "a" : 0,
+        "b" : 21,
+        "c" : 0,
+        "value" : 21.0
+      },
+      "com/alibaba/fescar/common/exception/FrameworkException" : {
+        "a" : 0,
+        "b" : 17,
+        "c" : 2,
+        "value" : 17.11724276862369
+      },
+      "com/alibaba/fescar/common/exception/NotSupportYetException" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/common/exception/ShouldNeverHappenException" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader" : {
+        "a" : 35,
+        "b" : 102,
+        "c" : 21,
+        "value" : 109.86355173577815
+      },
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader$1" : {
+        "a" : 6,
+        "b" : 11,
+        "c" : 2,
+        "value" : 12.68857754044952
+      },
+      "com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException" : {
+        "a" : 0,
+        "b" : 15,
+        "c" : 0,
+        "value" : 15.0
+      },
+      "com/alibaba/fescar/common/loader/LoadLevel" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/common/thread/NamedThreadFactory" : {
+        "a" : 3,
+        "b" : 18,
+        "c" : 2,
+        "value" : 18.35755975068582
+      },
+      "com/alibaba/fescar/common/util/BlobUtils" : {
+        "a" : 6,
+        "b" : 13,
+        "c" : 3,
+        "value" : 14.628738838327793
+      },
+      "com/alibaba/fescar/common/util/NetUtil" : {
+        "a" : 28,
+        "b" : 77,
+        "c" : 16,
+        "value" : 83.4805366537614
+      },
+      "com/alibaba/fescar/common/util/StringUtils" : {
+        "a" : 3,
+        "b" : 11,
+        "c" : 5,
+        "value" : 12.449899597988733
+      },
+      "com/alibaba/fescar/config/ConfigChangeListener" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/config/ConfigFuture" : {
+        "a" : 2,
+        "b" : 29,
+        "c" : 6,
+        "value" : 29.681644159311663
+      },
+      "com/alibaba/fescar/config/ConfigFuture$ConfigOperation" : {
+        "a" : 0,
+        "b" : 7,
+        "c" : 0,
+        "value" : 7.0
+      },
+      "com/alibaba/fescar/config/Configuration" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/config/ConfigurationFactory" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/config/FileConfiguration" : {
+        "a" : 7,
+        "b" : 49,
+        "c" : 0,
+        "value" : 49.49747468305833
+      },
+      "com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable" : {
+        "a" : 2,
+        "b" : 19,
+        "c" : 8,
+        "value" : 20.712315177207977
+      },
+      "com/alibaba/fescar/config/FileConfigurationTest" : {
+        "a" : 2,
+        "b" : 6,
+        "c" : 0,
+        "value" : 6.324555320336759
+      },
+      "com/alibaba/fescar/core/context/ContextCore" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/context/ContextCoreLoader" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder" : {
+        "a" : 2,
+        "b" : 3,
+        "c" : 1,
+        "value" : 3.7416573867739413
+      },
+      "com/alibaba/fescar/core/context/RootContext" : {
+        "a" : 1,
+        "b" : 21,
+        "c" : 4,
+        "value" : 21.4009345590327
+      },
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore" : {
+        "a" : 0,
+        "b" : 8,
+        "c" : 0,
+        "value" : 8.0
+      },
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore$1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/core/exception/AbstractExceptionHander" : {
+        "a" : 2,
+        "b" : 21,
+        "c" : 0,
+        "value" : 21.095023109728988
+      },
+      "com/alibaba/fescar/core/exception/AbstractExceptionHander$Callback" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/exception/TransactionException" : {
+        "a" : 0,
+        "b" : 7,
+        "c" : 0,
+        "value" : 7.0
+      },
+      "com/alibaba/fescar/core/exception/TransactionExceptionCode" : {
+        "a" : 4,
+        "b" : 27,
+        "c" : 2,
+        "value" : 27.367864366808018
+      },
+      "com/alibaba/fescar/core/message/CodecTest" : {
+        "a" : 6,
+        "b" : 12,
+        "c" : 0,
+        "value" : 13.416407864998739
+      },
+      "com/alibaba/fescar/core/model/BranchStatus" : {
+        "a" : 4,
+        "b" : 23,
+        "c" : 2,
+        "value" : 23.430749027719962
+      },
+      "com/alibaba/fescar/core/model/BranchType" : {
+        "a" : 4,
+        "b" : 14,
+        "c" : 2,
+        "value" : 14.696938456699069
+      },
+      "com/alibaba/fescar/core/model/GlobalStatus" : {
+        "a" : 4,
+        "b" : 27,
+        "c" : 2,
+        "value" : 27.367864366808018
+      },
+      "com/alibaba/fescar/core/model/Resource" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/model/ResourceManager" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/model/ResourceManagerInbound" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/model/ResourceManagerOutbound" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/model/TransactionManager" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyRequest" : {
+        "a" : 15,
+        "b" : 59,
+        "c" : 14,
+        "value" : 62.46599074696566
+      },
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyResponse" : {
+        "a" : 4,
+        "b" : 12,
+        "c" : 7,
+        "value" : 14.45683229480096
+      },
+      "com/alibaba/fescar/core/protocol/AbstractMessage" : {
+        "a" : 16,
+        "b" : 38,
+        "c" : 7,
+        "value" : 41.821047332652974
+      },
+      "com/alibaba/fescar/core/protocol/AbstractResultMessage" : {
+        "a" : 11,
+        "b" : 40,
+        "c" : 13,
+        "value" : 43.47413023856832
+      },
+      "com/alibaba/fescar/core/protocol/HeartbeatMessage" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 1,
+        "value" : 3.1622776601683795
+      },
+      "com/alibaba/fescar/core/protocol/MergeMessage" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/protocol/MergeResultMessage" : {
+        "a" : 21,
+        "b" : 34,
+        "c" : 7,
+        "value" : 40.570925550201586
+      },
+      "com/alibaba/fescar/core/protocol/MergedMessage" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/protocol/MergedWarpMessage" : {
+        "a" : 18,
+        "b" : 47,
+        "c" : 7,
+        "value" : 50.813384063650005
+      },
+      "com/alibaba/fescar/core/protocol/MessageCodec" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/protocol/MessageFuture" : {
+        "a" : 1,
+        "b" : 15,
+        "c" : 5,
+        "value" : 15.84297951775486
+      },
+      "com/alibaba/fescar/core/protocol/RegisterRMRequest" : {
+        "a" : 17,
+        "b" : 40,
+        "c" : 13,
+        "value" : 45.36518488885502
+      },
+      "com/alibaba/fescar/core/protocol/RegisterRMResponse" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/core/protocol/RegisterTMRequest" : {
+        "a" : 0,
+        "b" : 12,
+        "c" : 0,
+        "value" : 12.0
+      },
+      "com/alibaba/fescar/core/protocol/RegisterTMResponse" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/core/protocol/ResultCode" : {
+        "a" : 4,
+        "b" : 14,
+        "c" : 2,
+        "value" : 14.696938456699069
+      },
+      "com/alibaba/fescar/core/protocol/RpcMessage" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/core/protocol/UncompatibleVersionException" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/protocol/Version" : {
+        "a" : 0,
+        "b" : 8,
+        "c" : 0,
+        "value" : 8.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest" : {
+        "a" : 16,
+        "b" : 36,
+        "c" : 14,
+        "value" : 41.80908992073374
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse" : {
+        "a" : 1,
+        "b" : 10,
+        "c" : 1,
+        "value" : 10.099504938362077
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest" : {
+        "a" : 5,
+        "b" : 15,
+        "c" : 3,
+        "value" : 16.09347693943108
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse" : {
+        "a" : 0,
+        "b" : 7,
+        "c" : 0,
+        "value" : 7.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse" : {
+        "a" : 1,
+        "b" : 10,
+        "c" : 1,
+        "value" : 10.099504938362077
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest" : {
+        "a" : 8,
+        "b" : 28,
+        "c" : 8,
+        "value" : 30.199337741083
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse" : {
+        "a" : 0,
+        "b" : 7,
+        "c" : 0,
+        "value" : 7.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportRequest" : {
+        "a" : 8,
+        "b" : 28,
+        "c" : 8,
+        "value" : 30.199337741083
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportResponse" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest" : {
+        "a" : 5,
+        "b" : 16,
+        "c" : 3,
+        "value" : 17.029386365926403
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse" : {
+        "a" : 6,
+        "b" : 19,
+        "c" : 6,
+        "value" : 20.808652046684813
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse" : {
+        "a" : 0,
+        "b" : 5,
+        "c" : 2,
+        "value" : 5.385164807134504
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/RMInboundHandler" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/protocol/transaction/TCInboundHandler" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/ChannelManager" : {
+        "a" : 73,
+        "b" : 241,
+        "c" : 54,
+        "value" : 257.5383466592888
+      },
+      "com/alibaba/fescar/core/rpc/ClientMessageListener" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/ClientMessageSender" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/ClientType" : {
+        "a" : 4,
+        "b" : 14,
+        "c" : 2,
+        "value" : 14.696938456699069
+      },
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl" : {
+        "a" : 16,
+        "b" : 96,
+        "c" : 14,
+        "value" : 98.32598842625482
+      },
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable" : {
+        "a" : 2,
+        "b" : 19,
+        "c" : 3,
+        "value" : 19.339079605813716
+      },
+      "com/alibaba/fescar/core/rpc/RemotingServer" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/RemotingService" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/RpcContext" : {
+        "a" : 17,
+        "b" : 78,
+        "c" : 17,
+        "value" : 81.62107570964744
+      },
+      "com/alibaba/fescar/core/rpc/ServerMessageListener" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/ServerMessageSender" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/TransactionMessageHandler" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting" : {
+        "a" : 29,
+        "b" : 212,
+        "c" : 25,
+        "value" : 215.42980295214494
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1" : {
+        "a" : 5,
+        "b" : 28,
+        "c" : 4,
+        "value" : 28.722813232690143
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2" : {
+        "a" : 1,
+        "b" : 10,
+        "c" : 2,
+        "value" : 10.246950765959598
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3" : {
+        "a" : 1,
+        "b" : 7,
+        "c" : 0,
+        "value" : 7.0710678118654755
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4" : {
+        "a" : 1,
+        "b" : 7,
+        "c" : 0,
+        "value" : 7.0710678118654755
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient" : {
+        "a" : 16,
+        "b" : 114,
+        "c" : 21,
+        "value" : 117.01709276853532
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1" : {
+        "a" : 1,
+        "b" : 12,
+        "c" : 0,
+        "value" : 12.041594578792296
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1" : {
+        "a" : 1,
+        "b" : 15,
+        "c" : 0,
+        "value" : 15.033296378372908
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2" : {
+        "a" : 1,
+        "b" : 14,
+        "c" : 1,
+        "value" : 14.071247279470288
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable" : {
+        "a" : 17,
+        "b" : 59,
+        "c" : 10,
+        "value" : 62.20932405998317
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer" : {
+        "a" : 3,
+        "b" : 78,
+        "c" : 6,
+        "value" : 78.28793010419933
+      },
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1" : {
+        "a" : 0,
+        "b" : 10,
+        "c" : 1,
+        "value" : 10.04987562112089
+      },
+      "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1" : {
+        "a" : 1,
+        "b" : 5,
+        "c" : 1,
+        "value" : 5.196152422706631
+      },
+      "com/alibaba/fescar/core/rpc/netty/ChannelEventListener" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/MessageCodecHandler" : {
+        "a" : 34,
+        "b" : 132,
+        "c" : 32,
+        "value" : 140.0142849854971
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig" : {
+        "a" : 2,
+        "b" : 29,
+        "c" : 11,
+        "value" : 31.080540535840107
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1" : {
+        "a" : 2,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.605551275463989
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode" : {
+        "a" : 0,
+        "b" : 19,
+        "c" : 4,
+        "value" : 19.4164878389476
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest" : {
+        "a" : 1,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.1622776601683795
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyClientConfig" : {
+        "a" : 0,
+        "b" : 14,
+        "c" : 2,
+        "value" : 14.142135623730951
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole" : {
+        "a" : 0,
+        "b" : 6,
+        "c" : 0,
+        "value" : 6.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory" : {
+        "a" : 8,
+        "b" : 87,
+        "c" : 18,
+        "value" : 89.20201791439474
+      },
+      "com/alibaba/fescar/core/rpc/netty/NettyServerConfig" : {
+        "a" : 0,
+        "b" : 10,
+        "c" : 3,
+        "value" : 10.44030650891055
+      },
+      "com/alibaba/fescar/core/rpc/netty/RegisterCheckAuthHandler" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/RegisterMsgListener" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/RmMessageListener" : {
+        "a" : 6,
+        "b" : 27,
+        "c" : 4,
+        "value" : 27.94637722496424
+      },
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient" : {
+        "a" : 61,
+        "b" : 283,
+        "c" : 49,
+        "value" : 293.6170975948097
+      },
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient$1" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/RpcClientHandler" : {
+        "a" : 3,
+        "b" : 26,
+        "c" : 0,
+        "value" : 26.1725046566048
+      },
+      "com/alibaba/fescar/core/rpc/netty/RpcEventLoopGroup" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/RpcServer" : {
+        "a" : 15,
+        "b" : 163,
+        "c" : 26,
+        "value" : 165.7407614318216
+      },
+      "com/alibaba/fescar/core/rpc/netty/RpcServerHandler" : {
+        "a" : 1,
+        "b" : 30,
+        "c" : 4,
+        "value" : 30.28200785945344
+      },
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient" : {
+        "a" : 40,
+        "b" : 219,
+        "c" : 37,
+        "value" : 225.67675999092154
+      },
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient$1" : {
+        "a" : 1,
+        "b" : 5,
+        "c" : 0,
+        "value" : 5.0990195135927845
+      },
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClientTest" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/TransportProtocolType" : {
+        "a" : 0,
+        "b" : 6,
+        "c" : 0,
+        "value" : 6.0
+      },
+      "com/alibaba/fescar/core/rpc/netty/TransportServerType" : {
+        "a" : 0,
+        "b" : 5,
+        "c" : 0,
+        "value" : 5.0
+      },
+      "com/alibaba/fescar/core/service/AddressWatcher" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/service/ConfigurationKeys" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/core/service/ServiceManager" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl" : {
+        "a" : 3,
+        "b" : 21,
+        "c" : 5,
+        "value" : 21.79449471770337
+      },
+      "com/alibaba/fescar/dubbo/TransactionPropagationFilter" : {
+        "a" : 8,
+        "b" : 71,
+        "c" : 12,
+        "value" : 72.44998274671981
+      },
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT" : {
+        "a" : 3,
+        "b" : 11,
+        "c" : 1,
+        "value" : 11.445523142259598
+      },
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$2" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/RMClientAT" : {
+        "a" : 2,
+        "b" : 11,
+        "c" : 0,
+        "value" : 11.180339887498949
+      },
+      "com/alibaba/fescar/rm/RMHandlerAT" : {
+        "a" : 10,
+        "b" : 45,
+        "c" : 0,
+        "value" : 46.09772228646444
+      },
+      "com/alibaba/fescar/rm/datasource/AbstractConnectionProxy" : {
+        "a" : 9,
+        "b" : 66,
+        "c" : 0,
+        "value" : 66.61080993352356
+      },
+      "com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy" : {
+        "a" : 0,
+        "b" : 8,
+        "c" : 0,
+        "value" : 8.0
+      },
+      "com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy" : {
+        "a" : 2,
+        "b" : 117,
+        "c" : 1,
+        "value" : 117.02136557056579
+      },
+      "com/alibaba/fescar/rm/datasource/AbstractStatementProxy" : {
+        "a" : 0,
+        "b" : 39,
+        "c" : 1,
+        "value" : 39.01281840626232
+      },
+      "com/alibaba/fescar/rm/datasource/AsyncWorker" : {
+        "a" : 19,
+        "b" : 69,
+        "c" : 9,
+        "value" : 72.13182376732202
+      },
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$1" : {
+        "a" : 1,
+        "b" : 9,
+        "c" : 0,
+        "value" : 9.055385138137417
+      },
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/rm/datasource/ConnectionContext" : {
+        "a" : 2,
+        "b" : 24,
+        "c" : 9,
+        "value" : 25.709920264364882
+      },
+      "com/alibaba/fescar/rm/datasource/ConnectionProxy" : {
+        "a" : 20,
+        "b" : 94,
+        "c" : 16,
+        "value" : 97.4268956705488
+      },
+      "com/alibaba/fescar/rm/datasource/DataSourceManager" : {
+        "a" : 15,
+        "b" : 77,
+        "c" : 5,
+        "value" : 78.60661549767933
+      },
+      "com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/rm/datasource/DataSourceProxy" : {
+        "a" : 2,
+        "b" : 17,
+        "c" : 1,
+        "value" : 17.146428199482248
+      },
+      "com/alibaba/fescar/rm/datasource/ParametersHolder" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy" : {
+        "a" : 2,
+        "b" : 13,
+        "c" : 1,
+        "value" : 13.19090595827292
+      },
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/rm/datasource/StatementProxy" : {
+        "a" : 0,
+        "b" : 9,
+        "c" : 0,
+        "value" : 9.0
+      },
+      "com/alibaba/fescar/rm/datasource/StatementProxy$1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/StatementProxy$2" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor" : {
+        "a" : 10,
+        "b" : 21,
+        "c" : 1,
+        "value" : 23.280893453645632
+      },
+      "com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor" : {
+        "a" : 4,
+        "b" : 22,
+        "c" : 3,
+        "value" : 22.561028345356956
+      },
+      "com/alibaba/fescar/rm/datasource/exec/DeleteExecutor" : {
+        "a" : 23,
+        "b" : 48,
+        "c" : 12,
+        "value" : 54.56189146281496
+      },
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate" : {
+        "a" : 10,
+        "b" : 18,
+        "c" : 4,
+        "value" : 20.97617696340303
+      },
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1" : {
+        "a" : 4,
+        "b" : 5,
+        "c" : 0,
+        "value" : 6.4031242374328485
+      },
+      "com/alibaba/fescar/rm/datasource/exec/Executor" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/exec/InsertExecutor" : {
+        "a" : 32,
+        "b" : 73,
+        "c" : 18,
+        "value" : 81.71291207636648
+      },
+      "com/alibaba/fescar/rm/datasource/exec/LockConflictException" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/rm/datasource/exec/LockRetryController" : {
+        "a" : 1,
+        "b" : 7,
+        "c" : 1,
+        "value" : 7.14142842854285
+      },
+      "com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/exec/PlainExecutor" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor" : {
+        "a" : 26,
+        "b" : 59,
+        "c" : 18,
+        "value" : 66.94027188471824
+      },
+      "com/alibaba/fescar/rm/datasource/exec/StatementCallback" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/exec/UpdateExecutor" : {
+        "a" : 38,
+        "b" : 90,
+        "c" : 22,
+        "value" : 100.13990213696037
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLDeleteRecognizer" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLInsertRecognizer" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLParsingException" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLRecognizer" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLSelectRecognizer" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLType" : {
+        "a" : 4,
+        "b" : 57,
+        "c" : 2,
+        "value" : 57.17516943569123
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLUpdateRecognizer" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory" : {
+        "a" : 11,
+        "b" : 17,
+        "c" : 8,
+        "value" : 21.77154105707724
+      },
+      "com/alibaba/fescar/rm/datasource/sql/WhereRecognizer" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer" : {
+        "a" : 10,
+        "b" : 21,
+        "c" : 2,
+        "value" : 23.345235059857508
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2" : {
+        "a" : 1,
+        "b" : 8,
+        "c" : 1,
+        "value" : 8.124038404635959
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer" : {
+        "a" : 16,
+        "b" : 53,
+        "c" : 6,
+        "value" : 55.68662316930342
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer" : {
+        "a" : 18,
+        "b" : 29,
+        "c" : 4,
+        "value" : 34.36568055487916
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1" : {
+        "a" : 1,
+        "b" : 8,
+        "c" : 1,
+        "value" : 8.124038404635959
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer" : {
+        "a" : 23,
+        "b" : 66,
+        "c" : 9,
+        "value" : 70.46985170979147
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1" : {
+        "a" : 1,
+        "b" : 8,
+        "c" : 1,
+        "value" : 8.124038404635959
+      },
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta" : {
+        "a" : 0,
+        "b" : 50,
+        "c" : 0,
+        "value" : 50.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/Field" : {
+        "a" : 0,
+        "b" : 5,
+        "c" : 0,
+        "value" : 5.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta" : {
+        "a" : 0,
+        "b" : 10,
+        "c" : 0,
+        "value" : 10.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexType" : {
+        "a" : 4,
+        "b" : 14,
+        "c" : 2,
+        "value" : 14.696938456699069
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/KeyType" : {
+        "a" : 0,
+        "b" : 5,
+        "c" : 0,
+        "value" : 5.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/Null" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/Row" : {
+        "a" : 3,
+        "b" : 11,
+        "c" : 3,
+        "value" : 11.789826122551595
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta" : {
+        "a" : 29,
+        "b" : 109,
+        "c" : 21,
+        "value" : 114.73011810331235
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1" : {
+        "a" : 2,
+        "b" : 8,
+        "c" : 1,
+        "value" : 8.306623862918075
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2" : {
+        "a" : 4,
+        "b" : 5,
+        "c" : 0,
+        "value" : 6.4031242374328485
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache" : {
+        "a" : 47,
+        "b" : 213,
+        "c" : 34,
+        "value" : 220.75778581966253
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords" : {
+        "a" : 10,
+        "b" : 36,
+        "c" : 4,
+        "value" : 37.57658845611188
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1" : {
+        "a" : 5,
+        "b" : 12,
+        "c" : 3,
+        "value" : 13.341664064126334
+      },
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor" : {
+        "a" : 14,
+        "b" : 28,
+        "c" : 5,
+        "value" : 31.70173496829472
+      },
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLog" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest" : {
+        "a" : 10,
+        "b" : 41,
+        "c" : 0,
+        "value" : 42.20189569201838
+      },
+      "com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/SQLUndoLog" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 2,
+        "value" : 3.605551275463989
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory" : {
+        "a" : 0,
+        "b" : 9,
+        "c" : 2,
+        "value" : 9.219544457292887
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1" : {
+        "a" : 3,
+        "b" : 4,
+        "c" : 0,
+        "value" : 5.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest" : {
+        "a" : 42,
+        "b" : 164,
+        "c" : 0,
+        "value" : 169.29264603047588
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogManager" : {
+        "a" : 28,
+        "b" : 91,
+        "c" : 14,
+        "value" : 96.23408959407264
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParser" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor" : {
+        "a" : 12,
+        "b" : 36,
+        "c" : 6,
+        "value" : 38.41874542459709
+      },
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor" : {
+        "a" : 8,
+        "b" : 30,
+        "c" : 4,
+        "value" : 31.304951684997057
+      },
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor" : {
+        "a" : 9,
+        "b" : 35,
+        "c" : 5,
+        "value" : 36.4828726939094
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler" : {
+        "a" : 7,
+        "b" : 22,
+        "c" : 0,
+        "value" : 23.08679276123039
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$1" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$2" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$3" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$4" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$5" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$6" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$7" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/Server" : {
+        "a" : 5,
+        "b" : 19,
+        "c" : 2,
+        "value" : 19.748417658131498
+      },
+      "com/alibaba/fescar/server/UUIDGenerator" : {
+        "a" : 10,
+        "b" : 14,
+        "c" : 2,
+        "value" : 17.320508075688775
+      },
+      "com/alibaba/fescar/server/coordinator/Core" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/coordinator/CoreFactory" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator" : {
+        "a" : 28,
+        "b" : 220,
+        "c" : 13,
+        "value" : 222.15535104966526
+      },
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$1" : {
+        "a" : 1,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.123105625617661
+      },
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$2" : {
+        "a" : 1,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.123105625617661
+      },
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$3" : {
+        "a" : 1,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.123105625617661
+      },
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$4" : {
+        "a" : 1,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.123105625617661
+      },
+      "com/alibaba/fescar/server/coordinator/DefaultCore" : {
+        "a" : 25,
+        "b" : 236,
+        "c" : 30,
+        "value" : 239.2091135387613
+      },
+      "com/alibaba/fescar/server/coordinator/DefaultCore$1" : {
+        "a" : 4,
+        "b" : 5,
+        "c" : 0,
+        "value" : 6.4031242374328485
+      },
+      "com/alibaba/fescar/server/lock/DefaultLockManagerImpl" : {
+        "a" : 46,
+        "b" : 80,
+        "c" : 17,
+        "value" : 93.83496150156401
+      },
+      "com/alibaba/fescar/server/lock/LockManager" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/lock/LockManagerFactory" : {
+        "a" : 0,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.0
+      },
+      "com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/server/session/AbstractSessionManager" : {
+        "a" : 3,
+        "b" : 95,
+        "c" : 9,
+        "value" : 95.4725091322104
+      },
+      "com/alibaba/fescar/server/session/BranchSession" : {
+        "a" : 40,
+        "b" : 101,
+        "c" : 22,
+        "value" : 110.83771921146699
+      },
+      "com/alibaba/fescar/server/session/DefaultSessionManager" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/server/session/DefaultSessionManager$1" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/server/session/FileBasedSessionManager" : {
+        "a" : 0,
+        "b" : 6,
+        "c" : 0,
+        "value" : 6.0
+      },
+      "com/alibaba/fescar/server/session/GlobalSession" : {
+        "a" : 37,
+        "b" : 99,
+        "c" : 21,
+        "value" : 107.75435026020992
+      },
+      "com/alibaba/fescar/server/session/Lockable" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/session/SessionCondition" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/server/session/SessionHolder" : {
+        "a" : 1,
+        "b" : 20,
+        "c" : 6,
+        "value" : 20.904544960366874
+      },
+      "com/alibaba/fescar/server/session/SessionLifecycle" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/session/SessionLifecycleListener" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/session/SessionManager" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager" : {
+        "a" : 46,
+        "b" : 130,
+        "c" : 22,
+        "value" : 139.64240043768942
+      },
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable" : {
+        "a" : 20,
+        "b" : 103,
+        "c" : 16,
+        "value" : 106.13670430157515
+      },
+      "com/alibaba/fescar/server/store/SessionStorable" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/store/TransactionStoreManager" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation" : {
+        "a" : 7,
+        "b" : 9,
+        "c" : 1,
+        "value" : 11.445523142259598
+      },
+      "com/alibaba/fescar/server/store/TransactionWriteFuture" : {
+        "a" : 1,
+        "b" : 27,
+        "c" : 5,
+        "value" : 27.477263328068172
+      },
+      "com/alibaba/fescar/server/store/TransactionWriteStore" : {
+        "a" : 12,
+        "b" : 17,
+        "c" : 1,
+        "value" : 20.83266665599966
+      },
+      "com/alibaba/fescar/server/store/TransactionWriteStore$1" : {
+        "a" : 6,
+        "b" : 7,
+        "c" : 0,
+        "value" : 9.219544457292887
+      },
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionScanner" : {
+        "a" : 24,
+        "b" : 85,
+        "c" : 19,
+        "value" : 90.34378783292186
+      },
+      "com/alibaba/fescar/spring/annotation/GlobalTransactional" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor" : {
+        "a" : 12,
+        "b" : 41,
+        "c" : 6,
+        "value" : 43.13930922024598
+      },
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1" : {
+        "a" : 0,
+        "b" : 7,
+        "c" : 1,
+        "value" : 7.0710678118654755
+      },
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2" : {
+        "a" : 4,
+        "b" : 5,
+        "c" : 0,
+        "value" : 6.4031242374328485
+      },
+      "com/alibaba/fescar/spring/annotation/MethodDesc" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/test/DataSourceBasicTest" : {
+        "a" : 4,
+        "b" : 13,
+        "c" : 0,
+        "value" : 13.601470508735444
+      },
+      "com/alibaba/fescar/test/DataSourceBasicTest$1" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/test/client/AppTest" : {
+        "a" : 7,
+        "b" : 23,
+        "c" : 2,
+        "value" : 24.124676163629633
+      },
+      "com/alibaba/fescar/test/client/AppTest$1" : {
+        "a" : 0,
+        "b" : 6,
+        "c" : 0,
+        "value" : 6.0
+      },
+      "com/alibaba/fescar/test/client/AppTest$MyBusinessException" : {
+        "a" : 0,
+        "b" : 1,
+        "c" : 0,
+        "value" : 1.0
+      },
+      "com/alibaba/fescar/test/common/ApplicationKeeper" : {
+        "a" : 3,
+        "b" : 12,
+        "c" : 0,
+        "value" : 12.36931687685298
+      },
+      "com/alibaba/fescar/test/common/ApplicationKeeper$1" : {
+        "a" : 2,
+        "b" : 19,
+        "c" : 0,
+        "value" : 19.1049731745428
+      },
+      "com/alibaba/fescar/tm/DefaultTransactionManager" : {
+        "a" : 12,
+        "b" : 26,
+        "c" : 0,
+        "value" : 28.635642126552707
+      },
+      "com/alibaba/fescar/tm/DefaultTransactionManager$1" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder" : {
+        "a" : 0,
+        "b" : 2,
+        "c" : 0,
+        "value" : 2.0
+      },
+      "com/alibaba/fescar/tm/TMClient" : {
+        "a" : 1,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.1622776601683795
+      },
+      "com/alibaba/fescar/tm/api/APITest" : {
+        "a" : 2,
+        "b" : 5,
+        "c" : 0,
+        "value" : 5.385164807134504
+      },
+      "com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl" : {
+        "a" : 0,
+        "b" : 17,
+        "c" : 0,
+        "value" : 17.0
+      },
+      "com/alibaba/fescar/tm/api/DefaultGlobalTransaction" : {
+        "a" : 0,
+        "b" : 28,
+        "c" : 7,
+        "value" : 28.861739379323623
+      },
+      "com/alibaba/fescar/tm/api/DemoCode" : {
+        "a" : 12,
+        "b" : 39,
+        "c" : 1,
+        "value" : 40.8166632639171
+      },
+      "com/alibaba/fescar/tm/api/DemoCode$1" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/tm/api/DemoCode$2" : {
+        "a" : 4,
+        "b" : 5,
+        "c" : 0,
+        "value" : 6.4031242374328485
+      },
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler" : {
+        "a" : 2,
+        "b" : 26,
+        "c" : 0,
+        "value" : 26.076809620810597
+      },
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1" : {
+        "a" : 1,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.1622776601683795
+      },
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2" : {
+        "a" : 1,
+        "b" : 3,
+        "c" : 0,
+        "value" : 3.1622776601683795
+      },
+      "com/alibaba/fescar/tm/api/FailureHandler" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/api/GlobalTransaction" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/api/GlobalTransactionContext" : {
+        "a" : 5,
+        "b" : 14,
+        "c" : 3,
+        "value" : 15.165750888103101
+      },
+      "com/alibaba/fescar/tm/api/GlobalTransactionRole" : {
+        "a" : 0,
+        "b" : 5,
+        "c" : 0,
+        "value" : 5.0
+      },
+      "com/alibaba/fescar/tm/api/TransactionalExecutor" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$Code" : {
+        "a" : 0,
+        "b" : 7,
+        "c" : 0,
+        "value" : 7.0
+      },
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException" : {
+        "a" : 0,
+        "b" : 4,
+        "c" : 0,
+        "value" : 4.0
+      },
+      "com/alibaba/fescar/tm/api/TransactionalTemplate" : {
+        "a" : 7,
+        "b" : 12,
+        "c" : 0,
+        "value" : 13.892443989449804
+      },
+      "com/alibaba/fescar/tm/dubbo/AccountService" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/dubbo/BusinessService" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/dubbo/Order" : {
+        "a" : 0,
+        "b" : 16,
+        "c" : 0,
+        "value" : 16.0
+      },
+      "com/alibaba/fescar/tm/dubbo/OrderService" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/dubbo/StorageService" : {
+        "a" : 0,
+        "b" : 0,
+        "c" : 0,
+        "value" : 0.0
+      },
+      "com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl" : {
+        "a" : 4,
+        "b" : 19,
+        "c" : 0,
+        "value" : 19.4164878389476
+      },
+      "com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl" : {
+        "a" : 2,
+        "b" : 19,
+        "c" : 0,
+        "value" : 19.1049731745428
+      },
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl" : {
+        "a" : 7,
+        "b" : 27,
+        "c" : 0,
+        "value" : 27.892651361962706
+      },
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1" : {
+        "a" : 1,
+        "b" : 8,
+        "c" : 0,
+        "value" : 8.06225774829855
+      },
+      "com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl" : {
+        "a" : 4,
+        "b" : 19,
+        "c" : 0,
+        "value" : 19.4164878389476
+      }
+    },
+    "projectMetrics" : {
+      "a" : 1655,
+      "b" : 7437,
+      "c" : 1049,
+      "value" : 7690.799373277137
+    }
+  },
+  "methodOverrides" : {
+    "overriddenMethodCounts" : {
+      "ServerTest" : 0,
+      "WriteStoreTest" : 0,
+      "WriteStoreTest$1" : 16,
+      "com/alibaba/fescar/common/Constants" : 0,
+      "com/alibaba/fescar/common/XID" : 0,
+      "com/alibaba/fescar/common/exception/FrameworkErrorCode" : 0,
+      "com/alibaba/fescar/common/exception/FrameworkException" : 0,
+      "com/alibaba/fescar/common/exception/NotSupportYetException" : 0,
+      "com/alibaba/fescar/common/exception/ShouldNeverHappenException" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceLoader$1" : 0,
+      "com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException" : 0,
+      "com/alibaba/fescar/common/thread/NamedThreadFactory" : 0,
+      "com/alibaba/fescar/common/util/BlobUtils" : 0,
+      "com/alibaba/fescar/common/util/NetUtil" : 0,
+      "com/alibaba/fescar/common/util/StringUtils" : 0,
+      "com/alibaba/fescar/config/ConfigFuture" : 0,
+      "com/alibaba/fescar/config/ConfigFuture$ConfigOperation" : 0,
+      "com/alibaba/fescar/config/ConfigurationFactory" : 0,
+      "com/alibaba/fescar/config/FileConfiguration" : 21,
+      "com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable" : 0,
+      "com/alibaba/fescar/config/FileConfigurationTest" : 0,
+      "com/alibaba/fescar/core/context/ContextCoreLoader" : 0,
+      "com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder" : 0,
+      "com/alibaba/fescar/core/context/RootContext" : 0,
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore" : 3,
+      "com/alibaba/fescar/core/context/ThreadLocalContextCore$1" : 0,
+      "com/alibaba/fescar/core/exception/AbstractExceptionHander" : 0,
+      "com/alibaba/fescar/core/exception/TransactionException" : 0,
+      "com/alibaba/fescar/core/exception/TransactionExceptionCode" : 0,
+      "com/alibaba/fescar/core/message/CodecTest" : 0,
+      "com/alibaba/fescar/core/model/BranchStatus" : 0,
+      "com/alibaba/fescar/core/model/BranchType" : 0,
+      "com/alibaba/fescar/core/model/GlobalStatus" : 0,
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyRequest" : 2,
+      "com/alibaba/fescar/core/protocol/AbstractIdentifyResponse" : 2,
+      "com/alibaba/fescar/core/protocol/AbstractMessage" : 1,
+      "com/alibaba/fescar/core/protocol/AbstractResultMessage" : 3,
+      "com/alibaba/fescar/core/protocol/HeartbeatMessage" : 0,
+      "com/alibaba/fescar/core/protocol/MergeResultMessage" : 3,
+      "com/alibaba/fescar/core/protocol/MergedWarpMessage" : 3,
+      "com/alibaba/fescar/core/protocol/MessageFuture" : 0,
+      "com/alibaba/fescar/core/protocol/RegisterRMRequest" : 3,
+      "com/alibaba/fescar/core/protocol/RegisterRMResponse" : 1,
+      "com/alibaba/fescar/core/protocol/RegisterTMRequest" : 1,
+      "com/alibaba/fescar/core/protocol/RegisterTMResponse" : 1,
+      "com/alibaba/fescar/core/protocol/ResultCode" : 0,
+      "com/alibaba/fescar/core/protocol/RpcMessage" : 0,
+      "com/alibaba/fescar/core/protocol/UncompatibleVersionException" : 0,
+      "com/alibaba/fescar/core/protocol/Version" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC" : 0,
+      "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/BranchReportResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest" : 4,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse" : 3,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse" : 1,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest" : 2,
+      "com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse" : 1,
+      "com/alibaba/fescar/core/rpc/ChannelManager" : 0,
+      "com/alibaba/fescar/core/rpc/ClientType" : 0,
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl" : 4,
+      "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable" : 0,
+      "com/alibaba/fescar/core/rpc/RpcContext" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient" : 5,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1" : 1,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable" : 0,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer" : 3,
+      "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/MessageCodecHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyClientConfig" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory" : 0,
+      "com/alibaba/fescar/core/rpc/netty/NettyServerConfig" : 0,
+      "com/alibaba/fescar/core/rpc/netty/RmMessageListener" : 1,
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient" : 12,
+      "com/alibaba/fescar/core/rpc/netty/RmRpcClient$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/RpcClientHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/RpcServer" : 10,
+      "com/alibaba/fescar/core/rpc/netty/RpcServerHandler" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient" : 12,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClient$1" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TmRpcClientTest" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TransportProtocolType" : 0,
+      "com/alibaba/fescar/core/rpc/netty/TransportServerType" : 0,
+      "com/alibaba/fescar/core/service/ConfigurationKeys" : 0,
+      "com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl" : 4,
+      "com/alibaba/fescar/dubbo/TransactionPropagationFilter" : 0,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT" : 4,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$1" : 1,
+      "com/alibaba/fescar/rm/AbstractRMHandlerAT$2" : 1,
+      "com/alibaba/fescar/rm/RMClientAT" : 0,
+      "com/alibaba/fescar/rm/RMHandlerAT" : 2,
+      "com/alibaba/fescar/rm/datasource/AbstractConnectionProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/AbstractStatementProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker" : 2,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$1" : 0,
+      "com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context" : 0,
+      "com/alibaba/fescar/rm/datasource/ConnectionContext" : 0,
+      "com/alibaba/fescar/rm/datasource/ConnectionProxy" : 0,
+      "com/alibaba/fescar/rm/datasource/DataSourceManager" : 8,
+      "com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder" : 0,
+      "com/alibaba/fescar/rm/datasource/DataSourceProxy" : 2,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy" : 1,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1" : 1,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2" : 1,
+      "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3" : 1,
+      "com/alibaba/fescar/rm/datasource/StatementProxy" : 1,
+      "com/alibaba/fescar/rm/datasource/StatementProxy$1" : 1,
+      "com/alibaba/fescar/rm/datasource/StatementProxy$2" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/DeleteExecutor" : 2,
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/InsertExecutor" : 2,
+      "com/alibaba/fescar/rm/datasource/exec/LockConflictException" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/LockRetryController" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException" : 0,
+      "com/alibaba/fescar/rm/datasource/exec/PlainExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor" : 1,
+      "com/alibaba/fescar/rm/datasource/exec/UpdateExecutor" : 2,
+      "com/alibaba/fescar/rm/datasource/sql/SQLParsingException" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/SQLType" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer" : 1,
+      "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer" : 5,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer" : 5,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer" : 5,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer" : 7,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Field" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/IndexType" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/KeyType" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Null" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/Row" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1" : 0,
+      "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2" : 4,
+      "com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLog" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser" : 2,
+      "com/alibaba/fescar/rm/datasource/undo/SQLUndoLog" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta" : 2,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogManager" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder" : 0,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor" : 2,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor" : 3,
+      "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor" : 2,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler" : 7,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$1" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$2" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$3" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$4" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$5" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$6" : 1,
+      "com/alibaba/fescar/server/AbstractTCInboundHandler$7" : 1,
+      "com/alibaba/fescar/server/Server" : 0,
+      "com/alibaba/fescar/server/UUIDGenerator" : 0,
+      "com/alibaba/fescar/server/coordinator/CoreFactory" : 0,
+      "com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator" : 11,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$1" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$2" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$3" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCoordinator$4" : 0,
+      "com/alibaba/fescar/server/coordinator/DefaultCore" : 10,
+      "com/alibaba/fescar/server/coordinator/DefaultCore$1" : 0,
+      "com/alibaba/fescar/server/lock/DefaultLockManagerImpl" : 2,
+      "com/alibaba/fescar/server/lock/LockManagerFactory" : 0,
+      "com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder" : 0,
+      "com/alibaba/fescar/server/session/AbstractSessionManager" : 16,
+      "com/alibaba/fescar/server/session/BranchSession" : 4,
+      "com/alibaba/fescar/server/session/DefaultSessionManager" : 0,
+      "com/alibaba/fescar/server/session/DefaultSessionManager$1" : 4,
+      "com/alibaba/fescar/server/session/FileBasedSessionManager" : 0,
+      "com/alibaba/fescar/server/session/GlobalSession" : 10,
+      "com/alibaba/fescar/server/session/SessionCondition" : 0,
+      "com/alibaba/fescar/server/session/SessionHolder" : 0,
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager" : 4,
+      "com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable" : 0,
+      "com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation" : 0,
+      "com/alibaba/fescar/server/store/TransactionWriteFuture" : 0,
+      "com/alibaba/fescar/server/store/TransactionWriteStore" : 2,
+      "com/alibaba/fescar/server/store/TransactionWriteStore$1" : 0,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionScanner" : 0,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor" : 0,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1" : 3,
+      "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2" : 0,
+      "com/alibaba/fescar/spring/annotation/MethodDesc" : 0,
+      "com/alibaba/fescar/test/DataSourceBasicTest" : 0,
+      "com/alibaba/fescar/test/DataSourceBasicTest$1" : 7,
+      "com/alibaba/fescar/test/client/AppTest" : 0,
+      "com/alibaba/fescar/test/client/AppTest$1" : 3,
+      "com/alibaba/fescar/test/client/AppTest$MyBusinessException" : 0,
+      "com/alibaba/fescar/test/common/ApplicationKeeper" : 0,
+      "com/alibaba/fescar/test/common/ApplicationKeeper$1" : 0,
+      "com/alibaba/fescar/tm/DefaultTransactionManager" : 4,
+      "com/alibaba/fescar/tm/DefaultTransactionManager$1" : 0,
+      "com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder" : 0,
+      "com/alibaba/fescar/tm/TMClient" : 0,
+      "com/alibaba/fescar/tm/api/APITest" : 0,
+      "com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl" : 3,
+      "com/alibaba/fescar/tm/api/DefaultGlobalTransaction" : 7,
+      "com/alibaba/fescar/tm/api/DemoCode" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$1" : 3,
+      "com/alibaba/fescar/tm/api/DemoCode$2" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler" : 3,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1" : 0,
+      "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2" : 0,
+      "com/alibaba/fescar/tm/api/GlobalTransactionContext" : 0,
+      "com/alibaba/fescar/tm/api/GlobalTransactionRole" : 0,
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$Code" : 0,
+      "com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException" : 0,
+      "com/alibaba/fescar/tm/api/TransactionalTemplate" : 0,
+      "com/alibaba/fescar/tm/dubbo/Order" : 0,
+      "com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl" : 1,
+      "com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl" : 1,
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl" : 1,
+      "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1" : 0,
+      "com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl" : 1
+    },
+    "averageOverriddenMethodCount" : 1.28
+  }
+}
